@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenClaw Model Manager</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🦞 OpenClaw Model Manager</h1>
+      <button class="btn" onclick="reloadGateway()">🔄 重载网关</button>
+    </header>
+    
+    <div id="app">
+      <div class="loading">加载中...</div>
+    </div>
+  </div>
+  
+  <!-- 模态框 -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal" id="modal-content"></div>
+  </div>
+  
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+  
+  <script src="/app.js"></script>
+</body>
+</html>
