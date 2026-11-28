@@ -1,51 +1,56 @@
 # OpenClaw Model Manager
 
-本地 Web 管理面板，用于可视化管理 OpenClaw 的模型配置。
+<p>
+  <a href="./README.md"><img src="https://img.shields.io/badge/Docs-English-2563EB?style=flat-square" alt="English" /></a>
+  <a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/%E6%96%87%E6%A1%A3-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-64748B?style=flat-square" alt="简体中文" /></a>
+</p>
 
-## 功能特性
+A local web management panel for visually configuring and managing OpenClaw model settings.
 
-- 🔄 **主模型切换**：下拉选择当前使用的主模型
-- 📋 **备选链管理**：拖拽排序备选模型优先级
-- 🏢 **服务商管理**：添加/编辑/删除自定义模型服务商
-- 🔐 **认证状态**：查看 OAuth 和 API Key 状态
-- 💾 **预设方案**：保存和切换模型配置预设
+## Features
 
-## 快速开始
+- 🔄 **Primary Model Switching**: Select the active primary model from a dropdown menu
+- 📋 **Fallback Chain Management**: Drag and drop to reorder fallback model priorities
+- 🏢 **Provider Management**: Add, edit, and delete custom model providers
+- 🔐 **Authentication Status**: View OAuth and API Key connection status
+- 💾 **Configuration Presets**: Save and switch between model configuration presets
 
-### 开发模式（多文件，修改后即时生效）
+## Quick Start
+
+### Development Mode (Multi-file, changes apply immediately)
 ```bash
-npm run dev                # 本地访问
-npm run dev:lan            # 局域网访问
+npm run dev                # Localhost access
+npm run dev:lan            # LAN access
 ```
 
-### 打包模式（自动合并为单文件 + pkg 生成可执行文件）
+### Packaged Mode (Bundled single file + standalone executables via `pkg`)
 ```bash
-npm run build              # 生成 dist/openclaw-model-manager.js
-npm run pkg                # 生成三平台可执行文件
-npm run pkg:win            # 仅 Windows
-npm run pkg:mac            # 仅 macOS
-npm run pkg:linux          # 仅 Linux
+npm run build              # Generate dist/openclaw-model-manager.js
+npm run pkg                # Generate executables for all 3 platforms
+npm run pkg:win            # Windows only
+npm run pkg:mac            # macOS only
+npm run pkg:linux          # Linux only
 ```
 
-## 项目结构
+## Project Structure
 
 ```
-├── server.js              # 后端服务器（开发用）
-├── public/                # 前端文件（开发用）
+├── server.js              # Backend server (development)
+├── public/                # Frontend files (development)
 │   ├── index.html
 │   ├── style.css
 │   └── app.js
-├── scripts/build.js       # 构建脚本（合并为单文件）
-├── dist/                  # 构建输出
-└── presets.json           # 预设存储
+├── scripts/build.js       # Build script (bundles into a single file)
+├── dist/                  # Build output
+└── presets.json           # Saved presets storage
 ```
 
-## 配置文件自动检测
+## Automatic Config File Detection
 
-1. `--config-dir` 命令行参数
-2. 当前目录下的 `.openclaw/openclaw.json`
-3. 用户目录 `~/.openclaw/openclaw.json`
+1. `--config-dir` command-line argument
+2. `.openclaw/openclaw.json` in the current working directory
+3. `~/.openclaw/openclaw.json` in the user home directory
 
-## 许可证
+## License
 
 MIT
